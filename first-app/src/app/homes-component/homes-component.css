@@ -1,0 +1,107 @@
+/* ===== GLOBAL ===== */
+* {
+  box-sizing: border-box;
+  font-family: Arial, sans-serif;
+}
+
+body {
+  margin: 0;
+}
+
+/* ===== NAVBAR ===== */
+.navbar {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 15px 25px;
+  background: #2e7d32;
+  color: white;
+}
+
+.logo {
+  font-size: 22px;
+  font-weight: bold;
+}
+
+.nav-link {
+  font-size: 16px;
+}
+
+.search-box {
+  display: flex;
+  gap: 8px;
+}
+
+.search-box input {
+  padding: 8px;
+  border-radius: 4px;
+  border: none;
+}
+
+.search-box button {
+  padding: 8px 12px;
+  border: none;
+  border-radius: 4px;
+  background: #ffeb3b;
+  cursor: pointer;
+}
+
+/* ===== HOMES SECTION ===== */
+.homes-section {
+  padding: 30px;
+  background: #f4f6f8;
+}
+
+.homes-section h2 {
+  margin-bottom: 20px;
+}
+
+/* ===== CARDS ===== */
+.cards-container {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(220px, 1fr));
+  gap: 20px;
+}
+
+.home-card {
+  background: white;
+  padding: 15px;
+  border-radius: 10px;
+  box-shadow: 0 6px 15px rgba(0,0,0,0.1);
+  text-align: center;
+}
+
+.card-image {
+  font-size: 40px;
+  margin-bottom: 10px;
+}
+
+.home-card h3 {
+  margin: 10px 0 5px;
+}
+
+.home-card p {
+  color: #555;
+  margin-bottom: 10px;
+}
+
+.home-card button {
+  padding: 8px 12px;
+  border: none;
+  border-radius: 6px;
+  background: #2e7d32;
+  color: white;
+  cursor: pointer;
+}
+
+.home-card button:hover {
+  background: #1b5e20;
+}
+
+/* ===== RESPONSIVE ===== */
+@media (max-width: 768px) {
+  .navbar {
+    flex-direction: column;
+    gap: 10px;
+  }
+}

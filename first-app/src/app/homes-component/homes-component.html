@@ -1,0 +1,31 @@
+<!-- ================= NAVBAR ================= -->
+<nav class="navbar">
+  <div class="logo">🏡 MyHomes</div>
+
+  <div class="nav-center">
+    <span class="nav-link">Homes</span>
+  </div>
+
+  <div class="search-box">
+    <input
+      type="text"
+      placeholder="Search homes or location..."
+      [(ngModel)]="searchText"
+    />
+    <button>Search</button>
+  </div>
+</nav>
+
+<!-- ================= HOME CARDS ================= -->
+<section class="homes-section">
+  <h2>Our Homes</h2>
+
+  <div class="cards-container">
+    <div class="home-card" *ngFor="let home of filteredHomes">
+      <div class="card-image">🏠</div>
+      <h3>{{ home.type }}</h3>
+      <p>{{ home.location }}</p>
+      <button>View Details</button>
+    </div>
+  </div>
+</section>
