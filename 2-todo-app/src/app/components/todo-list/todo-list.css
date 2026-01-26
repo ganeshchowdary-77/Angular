@@ -1,0 +1,92 @@
+*{
+  margin: 0px;
+  padding: 0px;
+  box-sizing: border-box;
+}
+
+.todo-container{
+  background-color: aliceblue;
+  text-align: center;
+  border: 2px solid green;
+  display: flex;
+  flex-direction: column;
+  margin:auto;
+  padding: 20px;
+  width: 25vw;
+  height: auto;
+}
+
+.todo-container > h2{
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+  color:rgb(7, 233, 157);
+  margin-bottom: 20px;
+}
+
+form{
+  display: flex;
+  flex-direction: row;
+  justify-content: center;
+  margin-bottom: 20px;
+}
+
+form > *{
+  padding: 7px;
+}
+
+
+.todo-input:hover{
+  border: 2px solid black;
+}
+
+.add-btn{
+  cursor: pointer;
+  color: white;
+  font-weight: 700;
+  background-color: rgb(7, 233, 157);
+  border-radius: 10px;
+  border: 2px solid green;
+  margin-left: 10px;
+}
+
+.add-btn:hover{
+  background-color: rgb(4, 185, 124);
+}
+
+.todo-list{
+  display: flex;
+  flex-direction: column;
+  justify-content: flex-start;
+  gap: 10px;
+}
+
+.todo-item{
+  list-style-type: none;
+  border: 1px solid green;
+  padding: 10px;
+  background-color: rgb(4, 249, 167);
+  display: flex;
+  flex-direction: row;
+  justify-content: space-between;
+}
+
+.todo-item > input[type="checkbox"]{
+  width: 20px;
+  height: 20px;
+  accent-color: green;
+  cursor: pointer;
+}
+
+.delete-btn{
+  background-color: rgb(253, 2, 2);
+  color: white;
+  font-weight: 600 ;
+  padding: 5px;
+  border-radius: 10px;
+  border: 1px solid rgb(149, 3, 3);
+}
+
+.delete-btn:hover{
+  cursor: pointer;
+  background-color: rgb(156, 2, 2);
+}
+
