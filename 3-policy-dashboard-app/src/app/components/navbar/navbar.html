@@ -1,0 +1,126 @@
+<!-- MAIN NAVBAR -->
+<nav class="navbar">
+  <div class="navbar-container">
+
+    <!-- BRAND -->
+    <a routerLink="home"
+       class="brand"
+       (click)="closeSubNav()">
+
+      <div class="brand-icon">
+        <svg class="w-6 h-6 text-white" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+          <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2"
+            d="M9 12l2 2 4-4m5.618-4.016A11.955 11.955 0 0112 2.944a11.955 11.955 0 01-8.618 3.04A12.02 12.02 0 003 9c0 5.591 3.824 10.29 9 11.622 5.176-1.332 9-6.03 9-11.622 0-1.042-.133-2.052-.382-3.016z"/>
+        </svg>
+      </div>
+
+      <span class="brand-title">Policy Admin Dashboard</span>
+      
+    </a>
+
+    <!-- MAIN MENU -->
+    <ul class="main-menu">
+
+      <li>
+        <a routerLink="home"
+           class="nav-link"
+           routerLinkActive="nav-active"
+           (click)="closeSubNav()">
+          Home
+        </a>
+      </li>
+
+      <li>
+        <button
+          class="dropdown-btn"
+          (click)="toggleMenu('policyType')"
+          routerLinkActive="nav-active"
+          [class.nav-active]="activeMenu === 'policyType'"
+          [routerLinkActiveOptions]="{ exact: false }"
+        >
+          Policy Types
+          <svg
+            class="dropdown-icon"
+            [class.rotate-180]="activeMenu === 'policyType'"
+            fill="none"
+            viewBox="0 0 10 6"
+          >
+            <path stroke="currentColor" stroke-width="2" d="m1 1 4 4 4-4" />
+          </svg>
+        </button>
+
+      </li>
+
+      <li>
+        <button
+          class="dropdown-btn"
+          (click)="toggleMenu('policyCategory')"
+          routerLinkActive="nav-active"
+          [class.nav-active]="activeMenu === 'policyCategory'"
+          [routerLinkActiveOptions]="{ exact: false }"
+        >
+          Policy Category
+          <svg
+            class="dropdown-icon"
+            [class.rotate-180]="activeMenu === 'policyCategory'"
+            fill="none"
+            viewBox="0 0 10 6"
+          >
+            <path stroke="currentColor" stroke-width="2" d="m1 1 4 4 4-4" />
+          </svg>
+        </button>
+
+      </li>
+
+    </ul>
+
+    <!-- CTA -->
+    <div class="cta-wrapper">
+      <a class="btn-primary">
+        <svg class="w-4 h-4 mr-2" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+          <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2"
+            d="M12 4v16m8-8H4"/>
+        </svg>
+        Add New Policy
+      </a>
+    </div>
+
+  </div>
+</nav>
+
+<!-- SUB NAVBAR : POLICY TYPE -->
+@if (activeMenu === 'policyType') {
+  <nav class="subnav animate-slide-down">
+    <div class="subnav-container">
+      <a routerLink="life-insurance" class="subnav-link" routerLinkActive="subnav-active">
+        Life Insurance
+      </a>
+      <a routerLink="vehicle-insurance" class="subnav-link" routerLinkActive="subnav-active">
+        Vehicle Insurance
+      </a>
+      <a routerLink="health-insurance" class="subnav-link" routerLinkActive="subnav-active">
+        Health Insurance
+      </a>
+      <a routerLink="property-insurance" class="subnav-link" routerLinkActive="subnav-active">
+        Property Insurance
+      </a>
+    </div>
+  </nav>
+}
+
+<!-- SUB NAVBAR : POLICY CATEGORY -->
+@if (activeMenu === 'policyCategory') {
+  <nav class="subnav animate-slide-down">
+    <div class="subnav-container">
+      <a routerLink="individual-insurance" class="subnav-link" routerLinkActive="subnav-active">
+        Individual Insurance
+      </a>
+      <a routerLink="corporate-insurance" class="subnav-link" routerLinkActive="subnav-active">
+        Corporate Insurance
+      </a>
+      <a routerLink="family-insurance" class="subnav-link" routerLinkActive="subnav-active">
+        Family Insurance
+      </a>
+    </div>
+  </nav>
+}

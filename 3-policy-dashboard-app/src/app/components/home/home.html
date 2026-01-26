@@ -1,0 +1,132 @@
+<main>
+  <div class="grid-container">
+
+    <!-- Total Policies Card -->
+    <div class="grid-item total-item">
+      <h1>Total Policies</h1>
+      <h2>{{totalPolicies().length}}</h2>
+    </div>
+
+
+    <!-- active policies card -->
+    <div class="grid-item active-item">
+      <h1>Active Policies</h1>
+      <h2>{{activePolicies().length}}</h2>
+    </div>
+
+
+    <!-- inactive policies card -->
+    <div class="grid-item inactive-item">
+      <h1>Inactive Policies</h1>
+      <h2>{{inActivePolicies().length}}</h2>
+    </div>
+
+
+    <!-- life insurance card -->
+    <div class="grid-item life-item clickable-card" (click)="navToLife()">
+
+      <div class="card-content">
+        <h1>Life Insurance Policies</h1>
+        <h2>{{lifeInsurancePolicies().length}}</h2>
+      </div>
+
+      <div class="card-overlay">
+        <span>View Policies >></span>
+      </div>
+
+    </div>
+
+
+    <!-- health insurance card -->
+    <div class="grid-item health-item clickable-card" (click)="navToHealth()">
+
+      <div class="card-content">
+        <h1>Health Insurance Policies</h1>
+        <h2>{{healthInsurancePolicies().length}}</h2>
+      </div>
+
+      <div class="card-overlay">
+        <span>View Policies >></span>
+      </div>
+
+    </div>
+
+
+    <!-- vehicle insurance card -->
+    <div class="grid-item vehicle-item clickable-card" (click)="navToVehicle()">
+
+      <div class="card-content">
+        <h1>Vehicle Insurance Policies</h1>
+        <h2>{{vehicleInsurancePolicies().length}}</h2>
+      </div>
+
+      <div class="card-overlay">
+        <span>View Policies >></span>
+      </div>
+
+    </div>
+
+
+    <!-- property insurance card -->
+    <div class="grid-item property-item clickable-card" (click)="navToProperty()">
+
+      <div class="card-content">
+        <h1>Property Insurance Policies</h1>
+        <h2>{{propertyInsurancePolicies().length}}</h2>
+      </div>
+
+      <div class="card-overlay">
+        <span>View Policies >></span>
+      </div>
+
+    </div>
+
+
+
+    <!-- individual insurance card -->
+    <div class="grid-item individual-item clickable-card" (click)="navToIndividual()">
+
+      <div class="card-content">
+        <h1>Individual Insurance Policies</h1>
+        <h2>{{individualInsurancePolicies().length}}</h2>
+      </div>
+
+      <div class="card-overlay">
+        <span>View Policies >></span>
+      </div>
+
+    </div>
+
+
+    <!-- corporate insurance card -->
+    <div class="grid-item corporate-item clickable-card" (click)="navToCorporate()">
+
+      <div class="card-content">
+        <h1>Corporate Insurance Policies</h1>
+        <h2>{{corporateInsurancePolicies().length}}</h2>
+      </div>
+
+      <div class="card-overlay">
+        <span>View Policies >></span>
+      </div>
+
+    </div>
+
+
+    <!-- family insurance -->
+    <div class="grid-item family-item clickable-card" (click)="navToFamily()">
+
+      <div class="card-content">
+        <h1>Family Insurance Policies</h1>
+        <h2>{{familyInsurancePolicies().length}}</h2>
+      </div>
+
+      <div class="card-overlay">
+        <span>View Policies >></span>
+      </div>
+
+    </div>
+
+    
+  </div>
+</main>

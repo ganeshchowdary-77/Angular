@@ -1,0 +1,11 @@
+<div>
+    <h1>Number of Health Insurance Policies:</h1>
+  <h2>
+    {{lifeInsurancePolicies().length}}
+  </h2>
+  @for(policy of lifeInsurancePolicies(); track policy){
+    <pre>
+      {{policy | json}}
+    </pre>
+  }
+</div>

@@ -1,0 +1,119 @@
+/* You can add global styles to this file, and also import other style files */
+
+@import "tailwindcss";
+
+
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+/* ================= NAVBAR ================= */
+@layer components {
+  .navbar {
+    @apply fixed top-0 z-50 w-full
+           bg-white/90 backdrop-blur-md
+           border-b border-gray-200;
+  }
+
+  .navbar-container {
+    @apply max-w-7xl mx-auto p-4
+           flex items-center justify-between;
+  }
+
+  .brand {
+    @apply flex items-center gap-2;
+  }
+
+  .brand-icon {
+    @apply bg-green-600 p-1.5 rounded-lg;
+  }
+
+  .brand-title {
+    @apply text-xl font-bold tracking-wide text-gray-800;
+  }
+
+  .main-menu {
+    @apply hidden md:flex items-center gap-8 font-medium;
+  }
+
+  .nav-link {
+    @apply text-gray-900 hover:text-green-600 transition;
+  }
+
+  .nav-active {
+    @apply text-green-600 underline
+           underline-offset-4 decoration-2
+           decoration-green-600;
+  }
+
+  .dropdown-btn {
+    @apply flex items-center gap-2
+           text-gray-900 hover:text-green-600
+           transition;
+  }
+
+  .dropdown-icon {
+    @apply w-2.5 h-2.5 transition-transform;
+  }
+
+  .cta-wrapper {
+    @apply hidden md:flex;
+  }
+
+  .btn-primary {
+    @apply flex items-center
+           bg-green-700 text-white
+           hover:bg-green-800
+           rounded-lg px-5 py-2.5
+           text-sm font-medium
+           shadow-lg shadow-green-500/30
+           transition-transform hover:scale-105;
+  }
+}
+
+/* ================= SUB NAVBAR ================= */
+@layer components {
+  .subnav {
+    @apply w-full bg-white
+           border-b border-gray-200
+           shadow-sm
+           sticky top-[72px] z-40;
+  }
+
+  .subnav-container {
+    @apply max-w-7xl mx-auto
+          px-6 py-3
+          flex gap-8
+          justify-end;
+  }
+
+
+  .subnav-link {
+    @apply text-gray-700 font-medium
+           hover:text-green-600 transition;
+  }
+
+  .subnav-active {
+    @apply text-green-600 underline
+           underline-offset-4 decoration-2
+           decoration-green-600;
+  }
+}
+
+/* ================= ANIMATION ================= */
+@layer utilities {
+  .animate-slide-down {
+    animation: slideDown 0.35s ease-out;
+  }
+
+  @keyframes slideDown {
+    from {
+      opacity: 0;
+      transform: translateY(-10px);
+    }
+    to {
+      opacity: 1;
+      transform: translateY(0);
+    }
+  }
+}

@@ -1,0 +1,204 @@
+.grid-container {
+  /* border: 2px solid black; */
+  height: 100vh;
+  position: relative;
+  display: grid;
+  grid-template-rows: repeat(12, 1fr);
+  grid-template-columns: repeat(12, 1fr);
+  grid-gap: 2rem;
+  padding: 1rem;
+}
+
+.grid-item {
+  background: #ffffff;
+  border-radius: 16px;
+  padding: 1.5rem;
+  border: 1px solid #e5e7eb;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.06);
+  display: flex;
+  flex-direction: column;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  text-align: center;
+  color: #ffffff;
+  border: none;
+  transition:
+    transform 0.25s ease,
+    box-shadow 0.25s ease;
+}
+
+.grid-item h1 {
+  /* margin-top: 0.75rem; */
+  font-size: 1.6rem;
+  font-weight: 700;
+  letter-spacing: 0.12em;
+  text-transform: uppercase;
+}
+
+.grid-item h2 {
+  font-size: 4rem;
+  font-weight: 900;
+  margin-top: 0.75rem;
+}
+
+.grid-item:hover {
+  transform: scale(1.04);
+  box-shadow:
+    0 10px 24px rgba(0, 0, 0, 0.12);
+}
+
+
+
+.clickable-card {
+  position: relative;
+  cursor: pointer;
+  overflow: hidden;
+}
+
+.card-content {
+  transition: filter 0.25s ease, opacity 0.25s ease;
+}
+
+.card-overlay {
+  position: absolute;
+  inset: 0;
+
+  display: flex;
+  align-items: center;
+  justify-content: center;
+
+  background: rgba(0, 0, 0, 0.25);
+
+  opacity: 0;
+  visibility: hidden;
+
+  transition: opacity 0.25s ease, visibility 0.25s ease;
+}
+
+.card-overlay span {
+  font-size: 1.4rem;
+  font-weight: 800;
+  color: #ffffff;
+
+  letter-spacing: 0.08em;
+}
+
+.clickable-card:hover .card-content {
+  filter: blur(1px);
+  opacity: 0.6;
+}
+
+.clickable-card:hover .card-overlay {
+  opacity: 1;
+  visibility: visible;
+}
+
+
+
+
+.total-item{
+  grid-row: 1 / 5;
+  grid-column: 1 / 5;
+  background: linear-gradient(
+    135deg,
+    #013b64,
+    #a6c6f3
+  );
+}
+
+
+.active-item{
+  grid-row: 1 / 5;
+  grid-column: 5 / 9;
+    background: linear-gradient(
+    135deg,
+    #03ce2f,
+    #aeefb3
+  );
+}
+
+.inactive-item{
+  grid-row: 1 / 5;
+  grid-column: 9 / 13;
+    background: linear-gradient(
+    135deg,
+    #f9d4d1,
+    #fb3003
+  );
+}
+
+.life-item {
+  grid-row: 5 / 9;
+  grid-column: 1 / 4;
+    background: linear-gradient(
+    135deg,
+    #ecc6f0,
+    #e003f9
+  );
+}
+
+.health-item {
+  grid-row: 5 / 9;
+  grid-column: 4 / 7;
+    background: linear-gradient(
+    135deg,
+    #04b5f0,
+    #b5ef05
+  );
+}
+
+.vehicle-item {
+  grid-row: 5 / 9;
+  grid-column: 7 / 10;
+    background: linear-gradient(
+    135deg,
+    #644601d1,
+    #ed8734
+  );
+}
+
+.property-item {
+  grid-row: 5 / 9;
+  grid-column: 10 / 13;
+    background: linear-gradient(
+    135deg,
+    #2517eb,
+    #9814da
+  );
+}
+
+.individual-item {
+  grid-row: 9 / 13;
+  grid-column: 1 / 5;
+    background: linear-gradient(
+    135deg,
+    #ce0642,
+    #c4f308
+  );
+}
+
+.corporate-item {
+  grid-row: 9 / 13;
+  grid-column: 5 / 9;
+    background: linear-gradient(
+    135deg,
+    #04fdc7,
+    #2805d3
+  );
+}
+
+.family-item {
+  grid-row: 9 / 13;
+  grid-column: 9 / 13;
+    background: linear-gradient(
+    135deg,
+    #e303e7,
+    #fc5203
+  );
+}
+
+
+
+
